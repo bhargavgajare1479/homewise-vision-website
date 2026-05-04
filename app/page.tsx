@@ -75,14 +75,6 @@ export default function HomePage() {
             </Suspense>
           </div>
         </section>
-
-        <Suspense fallback={<div className="h-64 bg-muted/40 rounded-lg animate-pulse"></div>}>
-          <TestimonialSection />
-        </Suspense>
-        
-        <Suspense fallback={<div className="h-64 bg-muted/40 rounded-lg animate-pulse"></div>}>
-          <PricingSection />
-        </Suspense>
       </main>
     </div>
   )
